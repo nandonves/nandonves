@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./NANDO_Cinematic_Monocromatico.png" alt="NANDO" width="100%">
+<img src="./NANDO_Banner_GitHub_Final.png" alt="NANDO" width="100%">
 
 **Tecnologia • Conhecimento • Inovação**
 
